@@ -492,6 +492,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Platforms for orchestrating, transforming, and managing data pipelines. Enables AI agents to interact with complex ETL/ELT workflows, unify disparate data sources, and drive automated data operations across cloud and hybrid environments.
 
+- [Pleasant Feeds MCP](https://github.com/pleasantproducts/pleasant-feeds-mcp) - Hosted Streamable HTTP MCP servers for U.S. public-record commercial filings across 7 verticals (CMS clinics, DOL H-2A/H-2B seasonal hires, care facilities, EPA UST/spills, municipal site plans, storefronts, SEC Form D operating raises).
 - <img height="12" width="12" src="https://connection.keboola.com/favicon.ico" alt="Keboola Logo" /> **[Keboola](https://github.com/keboola/keboola-mcp-server)**<sup><sup>⭐</sup></sup> - Build robust data workflows, integrations, and analytics on a single intuitive platform.
 
 <br />
